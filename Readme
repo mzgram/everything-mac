@@ -1,0 +1,39 @@
+# everything-mac
+
+Instant file and folder search for macOS, inspired by the workflow of [voidtools Everything](https://www.voidtools.com/) on Windows.
+
+> This project is independent and is not affiliated with or endorsed by voidtools.
+
+## Features
+
+- Instant search by file and folder name
+- Windowed desktop app with an interface modeled on the original Everything
+- Choose which disks to index, including external drives
+
+## Why
+
+Windows users have Everything for fast, filename-focused search. everything-mac brings that workflow to the Mac. It was built by a working video editor who needs to find media files quickly across large libraries on multiple external drives.
+
+## Installation
+
+1. Go to the [Releases](https://github.com/mzgram/everything-mac/releases) page.
+2. Download the latest version.
+3. Open the downloaded file and move the app to your Applications folder.
+
+The app is not signed with an Apple developer certificate. If macOS blocks it on first launch, right-click the app, choose **Open**, then confirm.
+
+## Run from source
+
+Requires Python 3.
+
+```bash
+python3 everything_mac.py
+```
+
+## Contributing
+
+Issues and pull requests are welcome.
+
+## License
+
+See the LICENSE file.]
